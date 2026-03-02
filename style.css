@@ -1,0 +1,105 @@
+.mainpage{
+    margin-left: 500px;
+    border-radius: 15px;
+    border: 10px solid grey;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 700px;
+    height: 900px;
+}
+
+.mainpage .row1{
+    border-radius: 15px;
+    /* border: 5px solid red; */
+    width: 600px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: 50px;
+    background-image: url(https://i.pinimg.com/736x/8b/8b/43/8b8b4372fc58c91a804c9a8091a498f3.jpg);
+}
+.mainp{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.mainpage .row2{
+    border-radius: 15px;
+    /* border: 5px solid red; */
+    width: 600px;
+    height: 450px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.r2h{
+    font-size: 30px;
+    color: black;
+    padding-left: 15px;
+    text-align: start;
+    padding-top: 20px;
+}
+.r2p{
+    font-size: 20px;
+    color: black;
+    text-align: start;
+    padding-top: 20px;
+    padding-left: 15px;
+}
+.mainbtn{
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-align: center;
+    display: block;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.mainbtn2{
+ 
+    background-color: transparent;
+    font-weight: bold;
+    padding: 10px 20px;
+    text-align: center;
+    display: block;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.page2{
+    margin-left: 500px;
+    border-radius: 15px;
+    border: 10px solid grey;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 700px;
+    height: 900px;
+}
+.pgrow1{
+    border-radius: 15px;
+    /* border: 5px solid red; */
+    width: 600px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: 50px;
+    background-image: url(https://i.pinimg.com/736x/8b/8b/43/8b8b4372fc58c91a804c9a8091a498f3.jpg);
+}
+.signin{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+.signh{
+    font-size: 30px;
+    color: black;
+    padding-left: 15px;
+    text-align: start;
+    padding-top: 20px;
+}
